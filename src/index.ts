@@ -4,6 +4,10 @@
 // fazon:exports:begin `fazon sync` writes the exports up to fazon:exports:end from the specs; edit outside them.
 export { default as Badge } from "./components/badge/Badge.vue";
 export { default as Button } from "./components/button/Button.vue";
+export { default as Card } from "./components/card/Card.vue";
+export { default as CardHeader } from "./components/card/CardHeader.vue";
+export { default as CardBody } from "./components/card/CardBody.vue";
+export { default as CardFooter } from "./components/card/CardFooter.vue";
 export { default as Dialog } from "./components/dialog/Dialog.vue";
 export { default as DialogTrigger } from "./components/dialog/DialogTrigger.vue";
 export { default as DialogOverlay } from "./components/dialog/DialogOverlay.vue";

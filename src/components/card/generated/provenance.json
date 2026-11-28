@@ -1,0 +1,41 @@
+{
+  "fazon": 0,
+  "component": "Card",
+  "spec": {
+    "path": "specs/card.md",
+    "hash": "sha256:252dbc3b50ccc29777b4827d52836261e751894086698681859e15f72f0ac915"
+  },
+  "api": {
+    "hash": "sha256:9c5a91071e107575f5766d932c81c51b53a47a1c3bff3bd0cb3d84c8a6153b3a",
+    "approved": "2026-11-28"
+  },
+  "generation": {
+    "framework": "0.0.0",
+    "accepted": "2026-11-28",
+    "runs": [
+      {
+        "id": "20261128T215039Z-card-22fa",
+        "kind": "generate",
+        "status": "passed",
+        "iterations": 2,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.227428
+      },
+      {
+        "id": "20261128T223257Z-card-faba",
+        "kind": "feedback",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.107942
+      }
+    ],
+    "handEdits": 0,
+    "costUsd": 0.33537,
+    "costEstimated": false
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "fazon": 0,
+  "adapter": "vue",
+  "component": "Card",
+  "spec": "specs/card.md",
+  "forward": "Card",
+  "components": {
+    "Card": {
+      "file": "Card.vue",
+      "name": "FzCard",
+      "props": {},
+      "events": {},
+      "slots": {
+        "default": {
+          "required": false,
+          "props": {}
+        }
+      },
+      "exposed": {}
+    },
+    "CardHeader": {
+      "file": "CardHeader.vue",
+      "name": "FzCardHeader",
+      "props": {
+        "level": {
+          "type": "number",
+          "required": false,
+          "default": 3
+        }
+      },
+      "events": {},
+      "slots": {
+        "default": {
+          "required": true,
+          "props": {}
+        },
+        "description": {
+          "required": false,
+          "props": {}
+        }
+      },
+      "exposed": {}
+    },
+    "CardBody": {
+      "file": "CardBody.vue",
+      "name": "FzCardBody",
+      "props": {},
+      "events": {},
+      "slots": {
+        "default": {
+          "required": true,
+          "props": {}
+        }
+      },
+      "exposed": {}
+    },
+    "CardFooter": {
+      "file": "CardFooter.vue",
+      "name": "FzCardFooter",
+      "props": {},
+      "events": {},
+      "slots": {
+        "default": {
+          "required": true,
+          "props": {}
+        }
+      },
+      "exposed": {}
+    }
+  }
+}
