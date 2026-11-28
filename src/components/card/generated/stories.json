@@ -1,0 +1,178 @@
+{
+  "fazon": 0,
+  "component": "Card",
+  "spec": "specs/card.md",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "scale": 2
+  },
+  "fixtures": {
+    "project": {
+      "parts": {
+        "Header": [
+          {
+            "slots": {
+              "default": "Design system",
+              "description": "Tokens, components and their documentation."
+            }
+          }
+        ],
+        "Body": [
+          {
+            "slots": {
+              "default": "Updated two hours ago. 17 components, 3 waiting for review."
+            }
+          }
+        ],
+        "Footer": [
+          {
+            "slots": {
+              "default": [
+                {
+                  "component": "Button",
+                  "props": {
+                    "variant": "secondary"
+                  },
+                  "slots": {
+                    "default": "Settings"
+                  }
+                },
+                {
+                  "component": "Button",
+                  "props": {
+                    "variant": "primary"
+                  },
+                  "slots": {
+                    "default": "Open"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "frame": {
+        "width": 360
+      }
+    },
+    "header-only": {
+      "parts": {
+        "Header": [
+          {
+            "slots": {
+              "default": "Design system",
+              "description": "Tokens, components and their documentation."
+            }
+          }
+        ]
+      },
+      "frame": {
+        "width": 360
+      }
+    },
+    "long-content": {
+      "parts": {
+        "Header": [
+          {
+            "slots": {
+              "default": "The design system shared by every product team in the company",
+              "description": "Tokens, components, their documentation and the guidelines for contributing to them."
+            }
+          }
+        ],
+        "Body": [
+          {
+            "slots": {
+              "default": "Updated two hours ago. 17 components, 3 waiting for review."
+            }
+          }
+        ],
+        "Footer": [
+          {
+            "slots": {
+              "default": [
+                {
+                  "component": "Button",
+                  "props": {
+                    "variant": "ghost"
+                  },
+                  "slots": {
+                    "default": "Archive project"
+                  }
+                },
+                {
+                  "component": "Button",
+                  "props": {
+                    "variant": "secondary"
+                  },
+                  "slots": {
+                    "default": "Open settings"
+                  }
+                },
+                {
+                  "component": "Button",
+                  "props": {
+                    "variant": "primary"
+                  },
+                  "slots": {
+                    "default": "Open project"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "frame": {
+        "width": 240
+      }
+    }
+  },
+  "stories": [
+    {
+      "name": "card--project--default",
+      "storybookId": "card--project-default",
+      "grid": "axes",
+      "fixture": "project",
+      "axes": {},
+      "state": {
+        "name": "default"
+      },
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "card--header-only--default",
+      "storybookId": "card--header-only-default",
+      "grid": "fixtures",
+      "fixture": "header-only",
+      "axes": {},
+      "state": {
+        "name": "default"
+      },
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "card--long-content--default",
+      "storybookId": "card--long-content-default",
+      "grid": "fixtures",
+      "fixture": "long-content",
+      "axes": {},
+      "state": {
+        "name": "default"
+      },
+      "judge": [
+        "light"
+      ]
+    }
+  ]
+}
