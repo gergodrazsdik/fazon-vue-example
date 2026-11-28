@@ -632,18 +632,22 @@ export const LongContentSizeMdDefault: StoryObj = {
                     default: () => [
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Every component in the project is removed, together with its spec, stories, tests and screenshot baselines.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Pull requests that are still open keep their branches, but their checks will fail until the project is restored from a backup.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Members keep access to other projects. Their roles in this project are removed, and the audit log keeps a record of the deletion.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Integrations that publish this project's package stop at their next run.",
                       ),
                     ],
@@ -703,18 +707,22 @@ export const LongContentSizeLgDefault: StoryObj = {
                     default: () => [
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Every component in the project is removed, together with its spec, stories, tests and screenshot baselines.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Pull requests that are still open keep their branches, but their checks will fail until the project is restored from a backup.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Members keep access to other projects. Their roles in this project are removed, and the audit log keeps a record of the deletion.",
                       ),
                       h(
                         "p",
+                        { "data-fazon-content": "" },
                         "Integrations that publish this project's package stop at their next run.",
                       ),
                     ],
