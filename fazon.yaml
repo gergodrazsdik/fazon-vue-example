@@ -5,7 +5,7 @@
 ---
 fazon: 0
 adapter: vue
-image: ghcr.io/gergodrazsdik/fazon-verifier@sha256:e09b6bd1e280c0b1dc3c5f69b5b6e808d3fd962108fe98160b9749a3f72466b2
+image: ghcr.io/gergodrazsdik/fazon-verifier@sha256:4b1a336754b13226c5f6ff5ec378cb9939a1968467c25b30c2c18e4d19a8e7c0
 
 tokens:
   prefix: fz

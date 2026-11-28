@@ -16,5 +16,5 @@ allowBuilds:
 # framework's own workspace: these point those dependencies at the same build as package.json.
 # Temporary, with scripts/framework.sh.
 overrides:
-  "@fazon/core": "file:.fazon-framework/8717158b757503ed4c01f037564e0df213e3f9e2/packages/core"
-  "@fazon/adapter-vue": "file:.fazon-framework/8717158b757503ed4c01f037564e0df213e3f9e2/packages/adapter-vue"
+  "@fazon/core": "file:.fazon-framework/30a390d3bb4615a65cb2449393e5ff2c74b6bdf6/packages/core"
+  "@fazon/adapter-vue": "file:.fazon-framework/30a390d3bb4615a65cb2449393e5ff2c74b6bdf6/packages/adapter-vue"
