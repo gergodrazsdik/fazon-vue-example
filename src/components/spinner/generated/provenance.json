@@ -1,0 +1,51 @@
+{
+  "fazon": 0,
+  "component": "Spinner",
+  "spec": {
+    "path": "specs/spinner.md",
+    "hash": "sha256:b03c5ba564931e3cf7cfb720f2c54234bfc0318060383418d04be5fe6e82495f"
+  },
+  "api": {
+    "hash": "sha256:39b9d83f7fc446bae6eefd76451482a11e2cefa4b4740b07cd2451c419ffe3cc",
+    "approved": "2026-11-28"
+  },
+  "generation": {
+    "framework": "0.0.0",
+    "accepted": "2026-11-28",
+    "runs": [
+      {
+        "id": "20261128T203656Z-spinner-651d",
+        "kind": "generate",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.238671
+      },
+      {
+        "id": "20261128T205313Z-spinner-59b3",
+        "kind": "feedback",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.093639
+      },
+      {
+        "id": "20261128T210648Z-spinner-26ea",
+        "kind": "feedback",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.07341
+      }
+    ],
+    "handEdits": 0,
+    "costUsd": 0.40572,
+    "costEstimated": true
+  }
+}

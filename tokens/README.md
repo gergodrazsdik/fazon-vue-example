@@ -39,8 +39,8 @@ A cool grey with a blue accent, and red, green and amber for status. The font is
 | `font-weight` | 400, 500, 600 | `font-weight.body` 400, `font-weight.medium` 500, `font-weight.strong` 600 |
 | `line-height` | 1 1.25, 2 1.5 | `line-height.tight` 1.25, `line-height.body` 1.5 |
 | `shadow` | 1, 2, 3: one or two black layers, from 0 1px 2px to 0 16px 40px | `shadow.raised`, `shadow.popover`, `shadow.dialog` |
-| `duration` | 100, 150, 250 ms | `motion.duration.{fast, normal, slow}` |
-| `easing` | standard (0.2, 0, 0, 1), decelerate (0, 0, 0, 1), accelerate (0.3, 0, 1, 1) | `motion.easing.{standard, enter, exit}` |
+| `duration` | 100, 150, 250, 1000 ms | `motion.duration.{fast, normal, slow}`; `motion.duration.loop` for one turn of an animation that repeats |
+| `easing` | standard (0.2, 0, 0, 1), decelerate (0, 0, 0, 1), accelerate (0.3, 0, 1, 1), linear (0, 0, 1, 1) | `motion.easing.{standard, enter, exit}`; `motion.easing.linear` for an animation that repeats |
 
 The colour roles point at these raw tokens, under `color.`, in each theme:
 

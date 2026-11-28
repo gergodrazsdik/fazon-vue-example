@@ -1,0 +1,150 @@
+{
+  "fazon": 0,
+  "component": "Spinner",
+  "spec": "specs/spinner.md",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "scale": 2
+  },
+  "fixtures": {
+    "indicator": {},
+    "with-text": {
+      "slots": {
+        "default": "Loading results"
+      }
+    },
+    "long-text": {
+      "slots": {
+        "default": "Loading the results of every search in the workspace"
+      },
+      "frame": {
+        "width": 160
+      }
+    }
+  },
+  "stories": [
+    {
+      "name": "spinner--indicator--size-sm--default",
+      "storybookId": "spinner--indicator-size-sm-default",
+      "grid": "axes",
+      "fixture": "indicator",
+      "axes": {
+        "size": "sm"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "sm"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "spinner--indicator--size-md--default",
+      "storybookId": "spinner--indicator-size-md-default",
+      "grid": "axes",
+      "fixture": "indicator",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "spinner--indicator--size-lg--default",
+      "storybookId": "spinner--indicator-size-lg-default",
+      "grid": "axes",
+      "fixture": "indicator",
+      "axes": {
+        "size": "lg"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "lg"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "spinner--with-text--size-md--default",
+      "storybookId": "spinner--with-text-size-md-default",
+      "grid": "fixtures",
+      "fixture": "with-text",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "spinner--long-text--size-md--default",
+      "storybookId": "spinner--long-text-size-md-default",
+      "grid": "fixtures",
+      "fixture": "long-text",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    }
+  ]
+}

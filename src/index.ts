@@ -14,4 +14,5 @@ export { default as DialogBody } from "./components/dialog/DialogBody.vue";
 export { default as DialogFooter } from "./components/dialog/DialogFooter.vue";
 export { default as DialogClose } from "./components/dialog/DialogClose.vue";
 export { default as Link } from "./components/link/Link.vue";
+export { default as Spinner } from "./components/spinner/Spinner.vue";
 // fazon:exports:end
