@@ -85,9 +85,11 @@
   --fz-duration-100: 0.1s;
   --fz-duration-150: 0.15s;
   --fz-duration-250: 0.25s;
+  --fz-duration-1000: 1s;
   --fz-easing-standard: cubic-bezier(0.2, 0, 0, 1);
   --fz-easing-decelerate: cubic-bezier(0, 0, 0, 1);
   --fz-easing-accelerate: cubic-bezier(0.3, 0, 1, 1);
+  --fz-easing-linear: cubic-bezier(0, 0, 1, 1);
   --fz-color-surface-base: var(--fz-color-neutral-0);
   --fz-color-surface-raised: var(--fz-color-neutral-0);
   --fz-color-surface-subtle: var(--fz-color-neutral-50);
@@ -165,9 +167,11 @@
   --fz-motion-duration-fast: var(--fz-duration-100);
   --fz-motion-duration-normal: var(--fz-duration-150);
   --fz-motion-duration-slow: var(--fz-duration-250);
+  --fz-motion-duration-loop: var(--fz-duration-1000);
   --fz-motion-easing-standard: var(--fz-easing-standard);
   --fz-motion-easing-enter: var(--fz-easing-decelerate);
   --fz-motion-easing-exit: var(--fz-easing-accelerate);
+  --fz-motion-easing-linear: var(--fz-easing-linear);
   --fz-shadow-raised: var(--fz-shadow-1);
   --fz-shadow-popover: var(--fz-shadow-2);
   --fz-shadow-dialog: var(--fz-shadow-3);
