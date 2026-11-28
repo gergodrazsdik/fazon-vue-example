@@ -81,7 +81,7 @@ jobs:
   # The reusable workflow, at the framework commit the packages and the image name (ADAPTER-003).
   # Until M5 the install builds that commit from source first (scripts/framework.sh).
   fazon:
-    uses: gergodrazsdik/fazon/.github/workflows/verify.yml@30a390d3bb4615a65cb2449393e5ff2c74b6bdf6
+    uses: gergodrazsdik/fazon/.github/workflows/verify.yml@073539818334e717173169f1fde4a0c756dc0188
     permissions:
       contents: read
       id-token: write # only its judge job uses it, for workload identity federation
