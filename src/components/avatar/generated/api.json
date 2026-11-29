@@ -1,0 +1,36 @@
+{
+  "fazon": 0,
+  "adapter": "vue",
+  "component": "Avatar",
+  "spec": "specs/avatar.md",
+  "forward": "Avatar",
+  "components": {
+    "Avatar": {
+      "file": "Avatar.vue",
+      "name": "FzAvatar",
+      "props": {
+        "src": {
+          "type": "string",
+          "required": false
+        },
+        "name": {
+          "type": "string",
+          "required": false
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "required": false,
+          "default": "md"
+        }
+      },
+      "events": {},
+      "slots": {},
+      "exposed": {}
+    }
+  }
+}

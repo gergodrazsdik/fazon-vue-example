@@ -1,0 +1,291 @@
+{
+  "fazon": 0,
+  "component": "Avatar",
+  "spec": "specs/avatar.md",
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "viewport": {
+    "width": 1024,
+    "height": 768,
+    "scale": 2
+  },
+  "fixtures": {
+    "photo": {
+      "props": {
+        "name": "Ada Lovelace",
+        "src": {
+          "image": "square"
+        }
+      }
+    },
+    "wide-photo": {
+      "props": {
+        "name": "Ada Lovelace",
+        "src": {
+          "image": "wide"
+        }
+      }
+    },
+    "tall-photo": {
+      "props": {
+        "name": "Ada Lovelace",
+        "src": {
+          "image": "tall"
+        }
+      }
+    },
+    "initials": {
+      "props": {
+        "name": "Ada Lovelace",
+        "src": {
+          "image": "missing"
+        }
+      }
+    },
+    "one-name": {
+      "props": {
+        "name": "Ada"
+      }
+    },
+    "anonymous": {}
+  },
+  "stories": [
+    {
+      "name": "avatar--photo--size-sm--default",
+      "storybookId": "avatar--photo-size-sm-default",
+      "grid": "axes",
+      "fixture": "photo",
+      "axes": {
+        "size": "sm"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "sm"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "avatar--photo--size-md--default",
+      "storybookId": "avatar--photo-size-md-default",
+      "grid": "axes",
+      "fixture": "photo",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "avatar--photo--size-lg--default",
+      "storybookId": "avatar--photo-size-lg-default",
+      "grid": "axes",
+      "fixture": "photo",
+      "axes": {
+        "size": "lg"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "lg"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "avatar--wide-photo--size-md--default",
+      "storybookId": "avatar--wide-photo-size-md-default",
+      "grid": "fixtures",
+      "fixture": "wide-photo",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "avatar--tall-photo--size-md--default",
+      "storybookId": "avatar--tall-photo-size-md-default",
+      "grid": "fixtures",
+      "fixture": "tall-photo",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "avatar--initials--size-md--default",
+      "storybookId": "avatar--initials-size-md-default",
+      "grid": "fixtures",
+      "fixture": "initials",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "avatar--one-name--size-md--default",
+      "storybookId": "avatar--one-name-size-md-default",
+      "grid": "fixtures",
+      "fixture": "one-name",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "avatar--anonymous--size-md--default",
+      "storybookId": "avatar--anonymous-size-md-default",
+      "grid": "fixtures",
+      "fixture": "anonymous",
+      "axes": {
+        "size": "md"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "md"
+          }
+        }
+      ],
+      "judge": [
+        "light"
+      ]
+    },
+    {
+      "name": "avatar--initials--size-sm--default",
+      "storybookId": "avatar--initials-size-sm-default",
+      "grid": "include",
+      "fixture": "initials",
+      "axes": {
+        "size": "sm"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "sm"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    },
+    {
+      "name": "avatar--initials--size-lg--default",
+      "storybookId": "avatar--initials-size-lg-default",
+      "grid": "include",
+      "fixture": "initials",
+      "axes": {
+        "size": "lg"
+      },
+      "state": {
+        "name": "default"
+      },
+      "set": [
+        {
+          "target": "root",
+          "props": {
+            "size": "lg"
+          }
+        }
+      ],
+      "judge": [
+        "light",
+        "dark"
+      ]
+    }
+  ]
+}

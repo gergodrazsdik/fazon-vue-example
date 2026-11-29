@@ -1,0 +1,63 @@
+{
+  "fazon": 0,
+  "component": "Avatar",
+  "spec": {
+    "path": "specs/avatar.md",
+    "hash": "sha256:39608365a8051a83b904366bfaf7443aaa93f5e4bdfd7bb291eea13f6683119e"
+  },
+  "api": {
+    "hash": "sha256:63521fa6dd1352b785d01def774e02c90ad685cab0b4db0dd01c4eb53bd8679f",
+    "approved": "2026-11-28"
+  },
+  "generation": {
+    "framework": "0.0.0",
+    "accepted": "2026-11-29",
+    "runs": [
+      {
+        "id": "20261128T234243Z-avatar-db07",
+        "kind": "generate",
+        "status": "needs-a-person",
+        "iterations": 3,
+        "models": [
+          "claude-sonnet-5-5",
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0.482357
+      },
+      {
+        "id": "20261129T000856Z-avatar-de91",
+        "kind": "feedback",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.136039
+      },
+      {
+        "id": "20261129T004416Z-avatar-4fd7",
+        "kind": "feedback",
+        "status": "needs-a-person",
+        "iterations": 5,
+        "models": [
+          "claude-sonnet-5-5",
+          "claude-opus-5-5"
+        ],
+        "costUsd": 0
+      },
+      {
+        "id": "20261129T005045Z-avatar-8a36",
+        "kind": "feedback",
+        "status": "passed",
+        "iterations": 1,
+        "models": [
+          "claude-sonnet-5-5"
+        ],
+        "costUsd": 0.112234
+      }
+    ],
+    "handEdits": 0,
+    "costUsd": 0.73063,
+    "costEstimated": false
+  }
+}
